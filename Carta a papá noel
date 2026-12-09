@@ -1,93 +1,127 @@
 ESTRUCTURA EXTRAÍDA DEL VIDEO:
 
-  - Ritmo general y estilo visual: Animación 2D plana estilo infantil vectorial.
-    Cortes directos rápidos (cada 3-5 s), micro-rebotes elásticos en personajes
-    y objetos, elementos flotantes con física suave, subtítulos dinámicos
-    palabra por palabra en el tercio superior.
-  - Gancho (primeros 3 segundos): Pregunta dilema ("¿Cómo escribimos la carta a
-    Papá Noel sin que pida 20 cosas?") con pergamino infinito que se desenrolla
-    y madre exasperada que grita a cámara.
+  - Ritmo general y estilo visual: Animación 2D cut-out digital (motion graphics
+    infantil). Planos estáticos con micro-zooms por corte directo (ritmo de 3
+    a 5 s). Interpolaciones elásticas (ease-in/out), deformación squash and
+    stretch en personajes, jerarquía tipográfica cinética en tercio superior con
+    recuadros de énfasis por palabra.
+  - Gancho (primeros 3 segundos): Contraste cómico de escala y ritmo. Despliegue
+    acelerado de un rollo infinito de juguetes hacia cámara y entrada abrupta de
+    la madre desde fuera de cuadro con punch-in gestual de enfado y texto
+    flotante en alerta.
 
 DESGLOSE DE ESCENAS:
 
-1)  Duración: 3 s (00:00 - 00:03) | Lugar: Cocina | Qué se ve: Plano medio. Niño
-    sobre mueble desenrolla una lista kilométrica; madre asoma desde la derecha
-    con gesto atónito. | Qué pasa: La lista cae al suelo mostrando juguetes. La
-    madre grita "¿VEINTE!?". Corte directo. | Subtítulo: "¿Cómo escribimos la
-    carta a Papá Noel sin que pida 20 cosas? ¿¡VEINTE!?" | Emoción/color:
-    Sorpresa cómica y agobio; violeta, beige y madera clara.
+1)  Duración: 3 s (00:00 - 00:03) | Lugar: Cocina pastel | Qué se ve: Plano
+    medio estático sobre barra de cocina. Niño rubio con peto azul al centro;
+    madre entra por la derecha ocupando el eje vertical. | Qué pasa: Un rollo de
+    papel se desenrolla verticalmente hacia el suelo con física de cascada,
+    mostrando iconos vectoriales cayendo. Al segundo 00:02, la madre entra por
+    slide lateral con ceño fruncido, boca abierta y brazo extendido señalando la
+    lista; aparece un bocadillo pop-up rojo con "¿¡VEINTE!?". Transición: corte
+    directo. | Subtítulo: "¿Cómo escribimos la carta a Papá Noel sin que pida 20
+    cosas? ¿¡VEINTE!?" | Emoción/color: Desborde cómico y saturación; lavanda
+    (#6C5CE7), crema y acentos rojos.
 
-2)  Duración: 4 s (00:03 - 00:07) | Lugar: Cocina / Catálogo | Qué se ve: Plano
-    medio. Niño con rotulador gigante frente a catálogo navideño. | Qué pasa: El
-    niño encierra con trazo rojo toda la página del catálogo. Corte directo. |
+2)  Duración: 4 s (00:03 - 00:07) | Lugar: Cocina (primer plano del catálogo) |
+    Qué se ve: Plano medio-corto. Niño empuña un rotulador gigante rojo;
+    catálogo infantil desplegado ("JUGUETES / ¡NOVEDAD!"). | Qué pasa: El
+    catálogo entra con scale-up con rebote elástico. El brazo del niño ejecuta
+    un trazado vectorial continuo en curva elíptica roja que encierra ambas
+    páginas. El niño sonríe con ojos en arco. Transición: corte directo. |
     Subtítulo: "Le das el catálogo de juguetes... y lo rodea entero." |
-    Emoción/color: Entusiasmo infantil pícaro; rojo brillante, blanco y azul.
+    Emoción/color: Impulso infantil voraz; rojo carmín, blanco neutro y azul
+    cielo.
 
-3)  Duración: 4 s (00:07 - 00:11) | Lugar: Cocina | Qué se ve: Plano medio de
-    madre abrazando al niño; burbujas transparentes con juguetes flotando
-    alrededor. | Qué pasa: Icono de corazón sobre la madre. El niño señala
-    juguetes suspendidos en burbujas. Pop-up flotante. Corte directo. |
-    Subtítulo: "Querer muchas cosas es normal. Lo que se aprende es a elegir." |
-    Emoción/color: Calma, validación empática; tonos pastel cálidos.
+3)  Duración: 4 s (00:07 - 00:11) | Lugar: Cocina | Qué se ve: Plano medio.
+    Madre inclinada junto al niño con contacto corporal; cinco orbes
+    transparentes suspendidos en el aire. | Qué pasa: Un glifo de corazón rosa
+    pulsa sobre la madre (alpha fade-in). Orbes circulares contienen los
+    juguetes aislados (oso, coche, libro, pelota, cohete) con micro-flotación
+    (sine wave). El niño estira el índice hacia el oso, generando un scale
+    bounce sobre la esfera seleccionada. Transición: corte directo. | Subtítulo:
+    "Querer muchas cosas es normal. Lo que se aprende es a elegir." |
+    Emoción/color: Contención y afecto; arena cálido, rosa suave y blanco
+    translúcido.
 
-4)  Duración: 5 s (00:11 - 00:16) | Lugar: Salón de juegos | Qué se ve: Plano
-    general. Niño rodeado de 16 juguetes en el piso. | Qué pasa: El niño salta
-    agitado de un juguete a otro sin profundizar en ninguno. Animación rápida de
-    vaivén. Corte directo. | Subtítulo: "En un estudio, con 16 juguetes, los
-    peques saltaban de uno a otro." | Emoción/color: Sobrecarga, dispersión;
-    alfombra roja, muebles lavanda.
+4)  Duración: 5 s (00:11 - 00:16) | Lugar: Salón con alfombra roja y ventanal |
+    Qué se ve: Plano general fijo con ángulo cenital ligero. 16 juguetes
+    dispersos desordenadamente en el suelo. | Qué pasa: El niño realiza un bucle
+    de animación agitado (hops laterales repetidos con rotación de torso y ojos
+    desorbitados). Salta sobre tambores y libros sin fijar la mirada,
+    visualizando la sobreestimulación sensorial. Transición: corte directo. |
+    Subtítulo: "En un estudio, con 16 juguetes, los peques saltaban de uno a
+    otro." | Emoción/color: Sobrecarga cognitiva y dispersión; rojo bermellón
+    dominante y violeta.
 
-5)  Duración: 4 s (00:16 - 00:20) | Lugar: Salón de juegos | Qué se ve: Mismo
-    encuadre, reducido a 4 juguetes ordenados. | Qué pasa: El niño juega
-    concentrado, sonriente y se pone un tambor de sombrero. Elementos apilables
-    elásticos. Corte directo. | Subtítulo: "Con cuatro, jugaban más rato con
-    cada uno, y de más maneras." | Emoción/color: Concentración, creatividad;
-    colores suaves y armónicos.
+5)  Duración: 4 s (00:16 - 00:20) | Lugar: Salón (mismo encuadre) | Qué se ve:
+    Plano general. Reducción a 4 elementos: bloques apilables, tambor, libro y
+    pelota. | Qué pasa: Desaparición de 12 activos mediante fade-out. El niño
+    desacelera su frame-rate gestual; parpadeo lento, sonrisa plácida. Apila
+    cubos A-B-C-D verticalmente, se encaja el tambor como casco en la cabeza y
+    sostiene la pelota en equilibrio. Transición: corte directo. | Subtítulo:
+    "Con cuatro, jugaban más rato con cada uno, y de más maneras." |
+    Emoción/color: Concentración, juego profundo; tonos armónicos y maderas
+    suaves.
 
 6)  Duración: 9 s (00:20 - 00:29) | Lugar: Cocina junto al refrigerador | Qué se
-    ve: Padre con rotulador y niño anotando en pizarra magnética ("Mis deseos").
-    Luego entra la abuela. | Qué pasa: El niño menciona deseos y el padre los
-    lista sin censura. La abuela elige uno ("bici") marcado con un check verde.
-    Corte directo. | Subtítulo: "Así que primero, lista de deseos en la nevera:
-    que diga todo sin un 'no'. ¿Abuelos quieren regalar algo? Que elijan de esta
-    lista." | Emoción/color: Apertura, colaboración familiar; blanco y verde
-    menta.
+    ve: Plano medio compuesto. Padre de pie a la izquierda con rotulador; niño a
+    la derecha; luego entra la abuela en el tercio derecho. Refrigerador blanco
+    como pizarra magnética. | Qué pasa: Lista interactiva titulada "Mis deseos":
+    el padre escribe con trazo lineal cada palabra que el niño suelta en speech
+    bubbles ("¡Pelota!", "¡Cohete!"). Al 00:26, la abuela entra por slide-in; el
+    brazo del padre hace de puntero guía hacia la palabra "bici", que se ilumina
+    con un check mark verde vector. Transición: corte directo. | Subtítulo: "Así
+    que primero, una lista de deseos en la nevera: que diga todo, sin un 'no'.
+    ¿Los abuelos quieren regalarle algo? Que elijan de esta lista." |
+    Emoción/color: Estructura, colaboración sin censura; blanco pulcro, verde
+    esmeralda y lavanda.
 
-7)  Duración: 10 s (00:29 - 00:39) | Lugar: Sofá del salón | Qué se ve: Madre e
-    hijo frente a plantilla de carta a Papá Noel con 4 casillas. | Qué pasa:
-    Los 4 ítems caen por gravedad: algo que quiere, necesita, para vestir y para
-    leer. La casilla 'quiero' se sustituye por tarjeta de plan experiencial
-    ("tarde de cometa"). Corte directo. | Subtítulo: "Y para la carta a Papá
-    Noel, elegís cuatro: algo que quiera, que necesite, para vestir y para leer.
-    Y si es un plan, mejor." | Emoción/color: Organización lúdica, ternura;
-    celeste, coral y crema.
+7)  Duración: 10 s (00:29 - 00:39) | Lugar: Salón / Sofá | Qué se ve: Plano
+    medio. Madre y niño sentados. En primer término flota una ficha blanca
+    estructurada en cuadrícula 2x2. | Qué pasa: La carta a Papá Noel se divide
+    en 4 cajas temáticas punteadas: "quiero", "necesito", "para vestir", "para
+    leer". Cada juguete cae dentro de su caja con gravedad y rebote: pelota,
+    botas de lluvia amarillas, suéter rojo y libro. Al segundo 00:37, la casilla
+    "quiero" recibe un reemplazo visual mediante pop por una tarjeta ilustrada:
+    "UNA TARDE DE COMETA" acompañada de destellos estrellados. Transición: corte
+    directo. | Subtítulo: "Y para la carta a Papá Noel, elegís cuatro: algo que
+    quiera, que necesite, para vestir y para leer. Y si uno de ellos es un plan,
+    mejor: una tarde volando una cometa." | Emoción/color: Claridad mental,
+    afecto; azul cielo, amarillo mostaza, coral.
 
-8)  Duración: 7 s (00:39 - 00:46) | Lugar: Parque al aire libre | Qué se ve:
-    Plano general. Padre e hijo volando cometa frente a buzón rojo navideño
-    ("Cartas a Papá Noel"). | Qué pasa: El niño introduce la carta de 4 deseos
-    en el buzón con salto de alegría; corazón flotante sobre ellos. Paneado
-    suave. | Subtítulo: "Una tarde volando una cometa. No pide menos: aprendió a
-    elegir." | Emoción/color: Gratitud, conexión al aire libre; verde césped,
-    cielo azul y rojo buzón.
+8)  Duración: 7 s (00:39 - 00:46) | Lugar: Exterior colina verde (día soleado) |
+    Qué se ve: Plano general estático. Cielo celeste con sol; buzón postal rojo
+    con corona dorada y rótulo "CARTAS A PAPÁ NOEL". Padre ondeando cometa
+    romboidal; niño en primer plano. | Qué pasa: La cometa oscila con ondulación
+    en el viento. El niño sostiene la ficha de 4 casillas, corre hacia el buzón
+    con ciclo de carrera alegre y la desliza por la ranura. Emerge un corazón
+    flotante con ease-up. Transición: corte directo. | Subtítulo: "No es que
+    pida menos: es que ha aprendido a elegir." | Emoción/color: Libertad,
+    satisfacción compartida; verde pradera, azul cerúleo y rojo buzón.
 
-9)  Duración: 4 s (00:46 - 00:50) | Lugar: Parque / Cierre promocional | Qué se
-    ve: Mismo fondo con miniatura del catálogo y tarjeta de llamada a la acción
-    en pantalla. | Qué pasa: Zoom-in a tarjeta final con rebote elástico. |
-    Subtítulo: "Envíaselo a ese padre que ya tiene el catálogo rodeado entero."
-    | Emoción/color: Cierre persuasivo y cómplice; blanco y naranja corporativo.
+9)  Duración: 4 s (00:46 - 00:50) | Lugar: Exterior / Pantalla de cierre de
+    marca | Qué se ve: Fondo desenfocado del parque. Aparece tarjeta blanca de
+    CTA central superpuesta, acompañada de logotipo animado. | Qué pasa: Zoom-in
+    frontal a la tarjeta de cierre; el catálogo de juguetes gira y cae hacia la
+    esquina superior derecha con rotación angular. Salida de audio resolutiva. |
+    Subtítulo: "Envíaselo a ese padre o madre que ya tiene el catálogo de
+    juguetes rodeado entero." | Emoción/color: Llamado a la acción cómplice;
+    blanco limpio y acento corporativo.
 
 PROPUESTA DE ADAPTACIÓN DE CIERRE (Para mi marca): Ultima escena: Duración: 4 s
 | Lugar: Fondo neutro minimalista en tono arena claro | Qué se ve: Tarjeta
-blanca central con trazo sutil estilo boil effect titulada "INVESTIGACIÓN
-PUBLICADA". | Qué pasa: Pop-up central suave + texto: "The influence of the
-number of toys in the environment on toddlers' play" + fuente "Dauch et al.
-(2018). Infant Behavior and Development, 50, 78-87 (EE.UU.)." + en rojo: "Menos
-opciones materiales fomentan un juego más profundo, creativo y autorregulado." |
-Subtítulo: "INVESTIGACIÓN PUBLICADA: Influencia del número de juguetes · Dauch
-et al. (2018) · Menos juguetes = juego más creativo y enfocado." |
-Emoción/color: Rigor, sobriedad; crema, blanco y rojo advertencia.
+blanca con leve animación de trazo tembloroso (boil effect) que titula
+"INVESTIGACIÓN PUBLICADA". | Qué pasa: Entrada con ligera animación hacia el
+centro + texto: "The influence of the number of toys in the environment on
+toddlers' play" + fuente "Dauch et al. (2018). Infant Behavior and
+Development, 50, 78-87 (EE.UU.)." + en rojo: "Menos opciones materiales fomentan
+periodos de atención más prolongados y juego más creativo." | Subtítulo:
+"INVESTIGACIÓN PUBLICADA: Influencia de la cantidad de juguetes · Fuente: Dauch
+et al. (2018) · Menos juguetes = mayor foco y creatividad." | Emoción/color:
+Rigor, sobriedad; crema, blanco y rojo advertencia.
 
 CIERRE:
- "Aprender a elegir es un regalo que dura para toda la vida." Acá
+"Aprender a elegir es un regalo que dura para toda la vida." Acá
     comparto herramientas para acompañar a tus hijos. / Seguime y guardalo.
     Psicología infantil · Lic. Eliseo Ledesma · Mat. [N°3284]
